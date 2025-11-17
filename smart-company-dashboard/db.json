@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "ayesha",
+      "name": "Ayesha Siyal",
+      "password": "password"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "Company Website Revamp",
+      "description": "Revamp landing and subscription flow.",
+      "owner": "Ayesha Siyal",
+      "status": "active"
+    },
+    {
+      "id": "36ae",
+      "title": "ayeha",
+      "description": "k.jdbsjchilub b ,jhvluylrgv ,jhbvyukgvhb ,jhbvluyv f",
+      "owner": "k.jbvhb",
+      "status": "paused"
+    },
+    {
+      "id": "f006",
+      "title": "ayeha",
+      "description": "k.jdbsjchilub b ,jhvluylrgv ,jhbvyukgvhb ,jhbvluyv f",
+      "owner": "k.jbvhb",
+      "status": "paused"
+    },
+    {
+      "id": "d30f",
+      "title": "nisha",
+      "description": "f you want, I can give you the fully working Login.jsx + AuthContext.jsx + ToastContext.jsx ready to paste — so your login will just work with json-server.",
+      "owner": "cepo",
+      "status": "done"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "projectId": 1,
+      "title": "Design hero section",
+      "completed": false
+    },
+    {
+      "id": "8dd6",
+      "title": "w,ekvn",
+      "projectId": null,
+      "completed": true
+    },
+    {
+      "id": "0f1e",
+      "title": "wlekjvn",
+      "projectId": null,
+      "completed": true
+    },
+    {
+      "id": "47f4",
+      "title": "ayesha",
+      "projectId": null,
+      "completed": true
+    },
+    {
+      "id": "a7f5",
+      "title": "ayesha",
+      "projectId": null,
+      "completed": true
+    }
+  ]
+}
