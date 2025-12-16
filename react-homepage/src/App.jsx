@@ -3,6 +3,9 @@ import Section1 from './components/section1/Section1'
 import img1 from './assets/about.jpeg'
 import img2 from './assets/about.jpg'
 import img3 from './assets/award.jpg'
+import Section2 from './components/section2/Section2'
+import Section3 from './components/section3/Section3'
+import Section4 from './components/Section4/Footer'
 const App = () => {
   const users=[
     {
@@ -37,6 +40,9 @@ const App = () => {
   return (
     <div>
       <Section1  users={users}/>
+      <Section2 />
+      <Section3 />
+      <Section4 />
     </div>
   )
 }
